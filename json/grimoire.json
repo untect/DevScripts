@@ -15,6 +15,9 @@
   "documentation": "https://docs.grimoirecodex.org/",
   "website": "https://grimoirecodex.org/",
   "repository": "https://github.com/hunter-read/grimoire",
+  "architectures": [
+    "amd64"
+  ],
   "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/grimoire.webp",
   "description": "Grimoire is a self-hosted library for tabletop RPG and wargame content. It indexes every page of your PDFs for full-text search and organises maps, tokens, audio and 3D models, with campaigns, a notes wiki, character sheets and an OPDS feed for e-readers.",
   "install_methods": [
