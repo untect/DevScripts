@@ -1,0 +1,48 @@
+{
+  "name": "Grimoire",
+  "slug": "grimoire",
+  "categories": [
+    24
+  ],
+  "date_created": "2026-12-11",
+  "type": "ct",
+  "platforms": [
+    "pve"
+  ],
+  "updateable": true,
+  "privileged": false,
+  "interface_port": 9481,
+  "documentation": "https://docs.grimoirecodex.org/",
+  "website": "https://grimoirecodex.org/",
+  "repository": "https://github.com/hunter-read/grimoire",
+  "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/grimoire.webp",
+  "description": "Grimoire is a self-hosted library for tabletop RPG and wargame content. It indexes every page of your PDFs for full-text search and organises maps, tokens, audio and 3D models, with campaigns, a notes wiki, character sheets and an OPDS feed for e-readers.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "ct/grimoire.sh",
+      "config_path": "/opt/grimoire/.env",
+      "resources": {
+        "cpu": 2,
+        "ram": 2048,
+        "hdd": 8,
+        "os": "Debian",
+        "version": "13"
+      }
+    }
+  ],
+  "default_credentials": {
+    "username": null,
+    "password": null
+  },
+  "notes": [
+    {
+      "text": "Create the admin account on your first visit to the web UI.",
+      "type": "info"
+    },
+    {
+      "text": "Your library goes in /opt/grimoire_library. Bind-mount your collection there, or change LIBRARY_PATH in /opt/grimoire/.env and restart grimoire.",
+      "type": "info"
+    }
+  ]
+}
